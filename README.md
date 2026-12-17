@@ -92,4 +92,4 @@ Os testes conferem o cálculo do peso por caixa, o rastreio de uma expedição a
 - Próximos passos: QR code nas caixas e tubetes, sensores de temperatura e umidade, assistente que responde perguntas sobre os dados
 
 ## Autor
-Gustavo · [LinkedIn](https://www.linkedin.com/in/gustavo-antunes-borges-159977264)
+Gustavo · [LinkedIn](https://www.linkedin.com/in/gustavo-antunes-borges)
